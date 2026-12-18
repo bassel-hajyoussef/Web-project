@@ -2,19 +2,38 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
- 
+
 
 </head>
+
 <body style="direction: rtl;">
     <header>
-        <div>
-        <img src="{% static 'images/logo.png' %}" alt="Logo" class="">
-
+        <div class="container">
+            <div>
+                <img src="{% static 'images/logo.png' %}" alt="Logo" class="logo-image">
+                <div class="logo-text">
+                    <span class="university-name">جامعة الشام العالمية</span>
+                    <span class="website-label">بوابة مفاضلة السكن الجامعي</span>
+                </div>
+            </div>
+         <nav>
+            <ul>
+                <li><a href="#">عن السكن الجامعي</a></li>
+                <li><a href="#">المرافق و الغرف</a></li>
+                <li><a href="#">آلية المفاضلة</a></li>
+                <li><a href="#">التواصل و الموقع</a></li>
+            </ul>
+         </nav>
+         <div class="header-apply">
+            <a href="#" class="apply">التسجيل على المفاضلة</a>
+         </div>
         </div>
     </header>
 </body>
+
 </html>
