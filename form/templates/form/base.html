@@ -10,14 +10,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
     <title>Document</title>
-
+    <link rel="stylesheet" href="{% static 'form/css/master.css' %}">
 
 </head>
 
 <body style="direction: rtl;">
     <header>
         <div class="container">
-            <div>
+            <div class="logo">
                 <img src="{% static 'form/images/logo.png' %}" alt="Logo" class="logo-image">
                 <div class="logo-text">
                     <span class="university-name">جامعة الشام العالمية</span>
@@ -26,21 +26,23 @@
             </div>
          <nav>
             <ul>
-                <li><a href="#">عن السكن الجامعي</a></li>
-                <li><a href="#">المرافق و الغرف</a></li>
-                <li><a href="#">آلية المفاضلة</a></li>
-                <li><a href="#">التواصل و الموقع</a></li>
+                <li><a class="ibm-plex-sans-arabic-semibold" href="#">عن السكن الجامعي</a></li>
+                <li><a class="ibm-plex-sans-arabic-semibold" href="#">المرافق و الغرف</a></li>
+                <li><a class="ibm-plex-sans-arabic-semibold" href="#">آلية المفاضلة</a></li>
+                <li><a class="ibm-plex-sans-arabic-semibold" href="#">التواصل و الموقع</a></li>
             </ul>
          </nav>
          <div class="header-apply">
-            <a href="#" class="apply">التسجيل على المفاضلة</a>
+            <a href="#" class="apply ibm-plex-sans-arabic-semibold">التسجيل على المفاضلة</a>
          </div>
         </div>
     </header>
 
     <div>
-        {% block content %}
-        {% endblock %}
+        <div class="container">
+                {% block content %}
+                {% endblock %}
+        </div>
     </div>
 </body>
 
