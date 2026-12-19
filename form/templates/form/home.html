@@ -1,6 +1,40 @@
 {% extends './base.html' %}
 
 {% block content %}
-    <h1>Welcome to the Home Page</h1>
-    <p>This is the home page of the application.</p>
+<section class="hero">
+  <div class="hero__content">
+    <span class="hero__badge">مفاضلة العام الدراسي ٢٠٢٦–٢٠٢٧ مفتوحة الآن</span>
+
+    <h1 class="hero__title">سكن جامعي هادئ ومجهز داخل الحرم الجامعي</h1>
+
+    <p class="hero__text">
+      توفر جامعة الشام العالمية لطلابها بيئة سكنية متكاملة تجمع بين القرب من
+      القاعات الدراسية، والهدوء الأكاديمي، والخدمات المعيشية المنظمة. قدّم طلبك
+      إلكترونياً للمفاضلة وفق الأولوية الجغرافية والأكاديمية.
+    </p>
+
+    <div class="hero__actions">
+      <a href="#" class="btn btn--primary">التسجيل على مفاضلة السكن ←</a>
+      <a href="#" class="btn btn--outline">استكشف تفاصيل السكن</a>
+    </div>
+
+    <div class="hero__stats">
+      <div class="stat">
+        <strong class="stat__value">٥ دقائق سيراً</strong>
+        <span class="stat__label">المسافة إلى الكليات والمكتبة المركزية</span>
+      </div>
+      <div class="stat">
+        <strong class="stat__value">٢٤ / ٧</strong>
+        <span class="stat__label">إشراف إداري وأمني مستمر</span>
+      </div>
+    </div>
+  </div>
+
+  <figure class="hero__media">
+    <img src="images/.campusjpg" alt="الساحة المركزية ومباني الكليات" />
+    <figcaption>
+      الحرم الجامعي الرئيسي لجامعة الشام العالمية — الساحة المركزية ومباني الكليات
+    </figcaption>
+  </figure>
+</section>
 {% endblock content %}

@@ -69,8 +69,88 @@
   font-style: normal;
 }
 
+.ibm-plex-sans-arabic-semibold {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
 .ibm-plex-sans-arabic-bold {
   font-family: "IBM Plex Sans Arabic", sans-serif;
   font-weight: 700;
   font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 0 var(--page-margin);
+}
+
+/* ======= Header ======= */
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    
+}
+
+header img {
+    width: 48px;
+    height: auto;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+header .logo-text {
+    font-family: var(--font-arabic);
+    display: flex;
+    flex-direction: column;
+}
+header .university-name {
+    font-size: 18px;
+    color: var(--color-primary);
+    font-weight: 700;
+  }
+
+header .website-label {
+    font-size: 12px;
+    color: var(--color-muted);
+}
+
+nav ul {
+  display: flex;
+  gap: 32px;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+nav ul a {
+    color: var(--color-on-secondary);
+    font-size: 14px;
+}
+nav ul li {
+  list-style: none;
+}
+
+ .header-apply a {
+    display: inline-block;
+    color: var(--color-on-primary);
+    background-color: var(--color-primary);
+    border-radius: var(--radius-md);
+    width: 200px;
+    height: 42px;
+    text-align: center;
+    line-height: 42px;
 }
