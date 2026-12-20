@@ -316,6 +316,10 @@ nav ul li {
     align-items:center;
     padding: 0 var(--page-margin);
   }
+  .hero__content, .hero__caption {
+    text-align: center;
+    display: block;
+  }
   .hero__title {
     font-size: 32px;
     line-height: 40px;
