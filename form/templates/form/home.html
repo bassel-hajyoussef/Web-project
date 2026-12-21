@@ -48,7 +48,7 @@
     <div class="hero-content1">
         <div class="hero-content1__content">
             <span class="hero__badge">عن السكن الجامعي</span>
-            <h2 class="hero-title">بيئة مصممة للتركيز والاستقرار الدراسي</h2>
+            <h2 class="hero__title">بيئة مصممة للتركيز والاستقرار الدراسي</h2>
             <p class="hero__text">
                 صُممت الوحدات السكنية في جامعة الشام العالمية لتلبي
                 احتياجات الطلبة القادمين من مختلف المناطق، مع فصل واضح
@@ -57,7 +57,7 @@
         </div>
         <div class="hero-content1__grid">
             <div class="hero-content1__item">
-                <img src="{% static 'form/images/book.png' %}" alt="الساحة المركزية ومباني الكليات" width="20"
+                <img src="{% static 'form/images/book.png' %}" width="20"
                     height="20" class="hero-image">
                 <h4 id="h4-inline">قاعات مطالعة مخصصة</h4>
                 <p class="hero__text">يضم كل مبنى سكني قاعات دراسة هادئة مفتوحة حتى
@@ -65,21 +65,21 @@
                     عالية الاعتمادية.</p>
             </div>
             <div class="hero-content1__item">
-                <img src="{% static 'form/images/logo-person.png' %}" alt="الساحة المركزية ومباني الكليات" width="20"
+                <img src="{% static 'form/images/logo-person.png' %}" width="20"
                     height="20" class="hero-image">
                 <h4 id="h4-inline">إشراف وأمن على مدار الساعة</h4>
                 <p class="hero__text">دخول منظم بالبطاقة الجامعية وبوابات إلكترونية، مع وجود
                     مشرفين مقيمين لضمان الهدوء والالتزام بالأنظمة الداخلية.</p>
             </div>
             <div class="hero-content1__item">
-                <img src="{% static 'form/images/igent.png' %}" alt="الساحة المركزية ومباني الكليات" width="20"
+                <img src="{% static 'form/images/igent.png' %}" width="20"
                     height="20" class="hero-image">
                 <h4 id="h4-inline">طاقة ومرافق خدمية متكاملة</h4>
                 <p class="hero__text">تغذية كهربائية مستمرة، تدفئة وتكييف مركزي، إضافة إلى
                     مغسلة ملابس وصالة طعام قريبة بأسعار جامعية مدعومة.</p>
             </div>
             <div class="hero-content1__item">
-                <img src="{% static 'form/images/bailding.png' %}" alt="الساحة المركزية ومباني الكليات" width="20"
+                <img src="{% static 'form/images/bailding.png' %}" width="20"
                     height="20" class="hero-image">
                 <h4 id="h4-inline">خيارات إقامة مفردة ومزدوجة</h4>
                 <p class="hero__text">تتيح المفاضلة اختيار غرفة فردية أو مزدوجة وفق التوافر والسنة
@@ -88,4 +88,54 @@
         </div>
     </div>
 </section>
+
+<section>
+    <div class="hero-content2">
+        <div>
+            <div>
+                <span class="hero__badge">معرض المرافق</span>
+                <h2 class="hero__title">صور من السكن والمرافق الجامعية</h2>
+            </div>
+            <div>
+                <p class="hero__text">إطلالة حقيقية على المباني السكنية، قاعات الدراسة المشتركة، ونماذج الغرف
+                    المتاحة ضمن مفاضلة هذا العام.</p>
+            </div>
+        </div>
+        <div>
+            <div>
+                <img src="{% static 'form/images/University-Campus.jpg' %}" alt="وحدة سكنية" width="800"
+                height="600" class="hero__image">
+                <h4 id="h4-inline">مبنى السكن الجامعي</h4>
+                <p class="hero__text">مداخل منظمة وساحات خضراء محيطة بأجنحة الطلبة</p>
+            </div>
+            <div>
+                <img src="{% static 'form/images/study-room.jpg' %}" alt="قاعة مطالعة" width="800"
+                height="600" class="hero__image">
+                <h4 id="h4-inline">قاعة المطالعة المركزية</h4>
+                <p class="hero__text">بيئة هادئة مجهزة للدراسة الفردية والمشاريع الجامعية</p>
+            </div>
+            <div>
+                <img src="{% static 'form/images/.jpg' %}" alt="الغرفة السكنية" width="800"
+                height="600" class="hero__image">
+                <h4 id="h4-inline">الغرف السكنية المجهزة</h4>
+                <p class="hero__text">مكتب دراسة مستقل، إضاءة طبيعية، وتجهيز فندقي منظم</p>
+            </div>
+        </div>
+    </div>
+</section>
+<hr>
+<section>
+    <div class="hero-content3">
+        <div>
+            <span class="hero__badge">آلية المفاضلة</span>
+            <h2 class="hero__title">خطوات التقديم على مفاضلة السكن الجامعي</h2>
+            <p class="hero__text">تتيح المفاضلة الإلكترونية للطلبة تقديم طلباتهم وفق الأولوية الجغرافية والأكاديمية، مع
+                متابعة حالة الطلب إلكترونياً.</p>
+            <div class ="hero__actions">
+                <a href="#" class="btn btn--primary">الانتقال إلى نموذج التسجيل ←</a>
+            </div>
+        </div>
+    </div>
+</section>
+
 {% endblock content %}
