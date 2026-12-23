@@ -225,6 +225,8 @@ section {
   font-size: 18px;
   color: var(--color-primary);
   font-weight: 600;
+  border-right: 3px solid var(--color-secondary);
+  padding-right: 8px;
 }
 
 .hero__title1 {
@@ -326,7 +328,7 @@ section {
   }
   .hero__content, .hero__caption {
     text-align: center;
-    display: block;
+    /* display: block; */
   }
   .hero__title {
     font-size: 32px;
@@ -417,6 +419,7 @@ section {
   .hero-content1__content {
     text-align: center;
     display: block;
+    padding-top: 10px;
   }
   .hero-content1__grid {
     grid-template-columns: 1fr;
@@ -539,4 +542,38 @@ section {
   display: flex; 
   gap: 40px;
   align-items: flex-start;
+}
+
+
+
+.hero-content4__content1 {
+  background-color: white; 
+  border: 1px solid #ccc; 
+  padding: 20px; 
+  margin: 0 auto;
+  width: 488px;
+  height: 478px;
+}
+
+
+.hero-content4__map-header {
+  /* font-family: var(--font-arabic);
+  font-size: 16px; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: var(--gutter-lg);
+}
+
+
+
+
+
+
+.apply-section .sub-info {
+  font-weight: 600;
+  color: var(--color-primary);
+  border-right: 3px solid var(--color-secondary);
+  padding-right: 8px;
 }
