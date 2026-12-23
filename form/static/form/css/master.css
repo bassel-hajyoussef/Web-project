@@ -532,3 +532,11 @@ section {
     gap: 16px;
   }
 }
+
+/* ======= Hero Section Four ======= */
+
+.hero-content4 {
+  display: flex; 
+  gap: 40px;
+  align-items: flex-start;
+}
