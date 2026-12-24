@@ -4,14 +4,85 @@
 <section class="apply-section">
     <span class="sub-info">دورة القبول 2026-2027</span>
     <h1>التسجيل على مفاضلة السكن الجامعي</h1>
-    <p> يرجى تعبئة جميع الحقول بدقة وإرفاق صورة واضحة لبطاقة الهوية وتحديد موقع سكنك الحالي على الخريطة المصغرة أدناه (إجباري لاحتساب أولوية البعد الجغرافي). </p>
-    
-    <form>
-        {% csrf_token %}
-        <fieldset>
-            <legend>1. البيانات الشخصية والأكاديمية</legend>
-            {{form}}
-        </fieldset>
-    </form>
+    <p> يرجى تعبئة جميع الحقول بدقة وإرفاق صورة واضحة لبطاقة الهوية وتحديد موقع سكنك الحالي على الخريطة المصغرة أدناه
+        (إجباري لاحتساب أولوية البعد الجغرافي). </p>
+    <div>
+        <div>
+            <div>
+                <h2>١. البيانات الشخصية والأكاديمية</h2>
+            </div>
+            <div>
+                <p>جميع الحقول مطلوبة</p>
+            </div>
+        </div>
+        <hr>
+        <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <div>
+                <label class="form-label" for ="fullname">الاسم الكامل</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+            <div>
+                <label class="form-label" for ="student_id">الرقم الجامعي</label><br>
+                <input type="text" id="student_id" name="student_id" placeholder="ENG123456" required>
+            </div>
+            <div>
+                <label class="form-label" for ="college">الكلية</label><br>
+                <select id="college" name="college" required>
+                    <option value="">اختر الكلية</option>
+                    <option value="engineering">كلية الهندسة</option>
+                    <option value="medicine">كلية الطب</option>
+                    <option value="arts">كلية الآداب</option>
+                    <option value="science">كلية العلوم</option>
+                </select>
+            </div>
+            <div>
+                <label class="form-label" for = "academic_year">السنة الدراسية</label><br>
+                <select id="academic_year" name="academic_year" required>
+                    <option value="">اختر السنة الدراسية</option>
+                    <option value="first_year">السنة الأولى</option>
+                    <option value="second_year">السنة الثانية</option>
+                    <option value="third_year">السنة الثالثة</option>
+                    <option value="fourth_year">السنة الرابعة</option>
+                    <option value="fifth_year">السنة الخامسة</option>
+                </select>
+            </div>
+            <div>
+                <label class="form-label"  for ="phone">رقم الهاتف الجوال</label><br>
+                <input type="text" id="phone" name="phone" placeholder="+963 9XX XXX XXX" required>
+            </div>
+            <div>
+                <label class="form-label" for ="email">البريد الإلكتروني</label><br>
+                <input type="email" id="email" name="email" placeholder="student@shamuniversity.edu" required>
+            </div>
+            <div>
+                <label class="form-label" for ="Type_Room">نوع الغرفة المطلوبة</label><br>
+                <div>
+                    <input type="radio" id="Type_Room" name="Type_Room" value="غرفة مزدوجة" required>
+                    <label class="form-label" for="Type_Room">غرفة مزدوجة</label>
+                </div>
+                <div>
+                    <input type="radio" id="Type_Room" name="Type_Room" value="غرفة فردية" required>
+                    <label class="form-label" for="Type_Room">غرفة فردية</label>
+                </div>
+            </div>
+        </form>
+    </div>
 </section>
+
+<!-- <section>
+    <div class="hero-content4">
+        <div class="hero-content4__content1">
+            <h2>٢. تحديد موقع السكن الحالي</h2>
+            <p>يرجى تحديد موقع سكنك الحالي على الخريطة المصغرة أدناه. هذا الإجراء ضروري لاحتساب أولوية البعد الجغرافي.</p>
+        </div>
+        <div class="hero-content4__content2">
+            <div class="hero-content4__map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086123456789!2d-122.419415484681!3d37.7749297797596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c5b5b5b5b%3A0x5b5b5b5b5b5b5b5b!2sSham%20University%20Dormitory!5e0!3m2!1sen!2sus!4v1610000000000" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</section> -->
+
 {% endblock content %}
